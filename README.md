@@ -1,7 +1,7 @@
 
-  # Academic Networking App
+  # Unicorn: An Academic Networking App
 
-  This is a code bundle for Academic Networking App. The original project is available at https://www.figma.com/design/aK4mP8W4kUsuXBt68MQoRL/Academic-Networking-App.
+  This is a code bundle for Unicorn. The original project is available at https://www.figma.com/design/aK4mP8W4kUsuXBt68MQoRL/Academic-Networking-App.
 
   ## Running the code
 
